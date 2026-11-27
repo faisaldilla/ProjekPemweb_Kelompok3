@@ -2,7 +2,7 @@
 
 Dashboard interaktif berbasis Streamlit untuk memantau dan menganalisis gempa bumi bermagnitudo 4.5 ke atas di wilayah Indonesia dan sekitarnya selama 3 tahun terakhir. Proyek ini dibuat sebagai tugas UAS.
 
-Link dashboard: [tempel link .streamlit.app di sini setelah deploy]
+Link dashboard: https://dashboardgempaindonesia-projek-kelompok3-ylsqcu6avhb5ln2qqde5nm.streamlit.app/
 
 ## Latar Belakang
 Indonesia berada di jalur pertemuan lempeng tektonik sehingga gempa bumi sering terjadi. Dashboard ini membantu melihat pola frekuensi, kekuatan, kedalaman, dan sebaran lokasi gempa agar mudah dipahami oleh pembaca non-teknis.
